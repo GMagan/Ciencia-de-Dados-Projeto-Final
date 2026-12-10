@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+scikit-learn
+xgboost
+duckdb
+holidays
+requests
+matplotlib
+seaborn
+pyarrow
+jupyter
